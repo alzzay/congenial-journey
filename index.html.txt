@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adams Appliances | Punchbowl NSW</title>
+
+  <meta name="description" content="Adams Appliances in Punchbowl, NSW. View trading hours, location, contact details and leave a review." />
+
+  <link rel="icon" type="image/png" href="favicon.png" />
+
+  <style>
+    :root {
+      --bg: #f8f8f8;
+      --text: #333;
+      --primary: #222;
+      --accent: #0066cc;
+      --card-bg: #ffffff;
+      --muted: #555;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      background-color: var(--primary);
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2em;
+    }
+
+    .logo {
+      display: block;
+      margin: 20px auto 0;
+      width: 100%;
+      max-width: 180px;
+      height: auto;
+    }
+
+    main {
+      flex: 1;
+      padding: 20px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    section {
+      margin-bottom: 25px;
+      background: var(--card-bg);
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    }
+
+    h2 {
+      color: var(--primary);
+      font-size: 1.5em;
+      margin: 0 0 10px;
+    }
+
+    .hours-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      font-size: 1.05em;
+    }
+
+    .hours-list li {
+      display: flex;
+      justify-content: space-between;
+      padding: 4px 0;
+      border-bottom: 1px solid #eee;
+    }
+
+    .hours-list li:last-child {
+      border-bottom: none;
+    }
+
+    .hours-day {
+      font-weight: bold;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .coming-soon {
+      text-align: center;
+      font-style: italic;
+      margin-top: 20px;
+      color: var(--muted);
+    }
+
+    footer {
+      background-color: var(--primary);
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9em;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 10px;
+      }
+
+      main {
+        padding: 10px;
+      }
+
+      .hours-list li {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Adams Appliances</h1>
+    <img src="logo.png" alt="Adams Appliances company logo" class="logo" />
+  </header>
+
+  <main>
+    <section class="trading-hours">
+      <h2>Trading Hours</h2>
+      <ul class="hours-list">
+        <li>
+          <span class="hours-day">Monday – Friday</span>
+          <span>9:00 AM – 6:00 PM</span>
+        </li>
+        <li>
+          <span class="hours-day">Saturday</span>
+          <span>10:00 AM – 4:00 PM</span>
+        </li>
+        <li>
+          <span class="hours-day">Sunday</span>
+          <span>Closed</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="location">
+      <h2>Find Us</h2>
+      <p>95 Wattle Street, Punchbowl, NSW 2196</p>
+      <p>
+        <a href="https://www.google.com/maps/search/?api=1&query=95+Wattle+Street+Punchbowl,+NSW+2196"
+           target="_blank" rel="noopener noreferrer">
+          View on Google Maps
+        </a>
+      </p>
+    </section>
+
+    <section class="contact">
+      <h2>Contact Us</h2>
+      <p><strong>Phone:</strong> (02) 8764 8621</p>
+      <p><strong>Email:</strong> info@adamsappliances.com.au</p>
+    </section>
+
+    <section class="leave-review">
+      <h2>Leave a Review</h2>
+      <p>
+        <a href="https://g.page/r/CSc2ag_Hq7EvEBE/review"
+           target="_blank" rel="noopener noreferrer">
+          Click here to leave a review on Google
+        </a>
+      </p>
+    </section>
+
+    <div class="coming-soon">
+      <p>Full website coming soon.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2024 Adams Appliances. All rights reserved.</p>
+  </footer>
+</body>
+</html>
